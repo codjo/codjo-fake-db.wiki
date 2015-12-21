@@ -12,7 +12,7 @@ Librairie permettant de simuler des acces BD.
 
 ## Mise en place
 
-* [[Intégration|Intégration de codjo-fake-db]] dans un projet
+* Intégration dans un projet
 * [[Utilisation|Utilisation de codjo-fake-db]] de la librairie
 
 ## Utilisation avancée
